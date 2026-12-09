@@ -4,8 +4,8 @@
   "type": "module",
   "description": "The Bun and Deno binaries the runtime smoke tests run on (installed only by the runtimes CI job)",
   "devDependencies": {
-    "bun": "1.4.4",
+    "bun": "1.4.5",
     "deno": "2.9.6",
-    "workerd": "1.20261110.1"
+    "workerd": "1.20261201.1"
   }
 }
