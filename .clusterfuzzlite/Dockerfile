@@ -1,5 +1,5 @@
 # ClusterFuzzLite build image (#231): the six cargo-fuzz targets in wasm-module/fuzz
-FROM gcr.io/oss-fuzz-base/base-builder-rust@sha256:3428d0a90b1e7efbe2ba947bd1d0c9a70594986b4b6553804547f1fb24cfc92f
+FROM gcr.io/oss-fuzz-base/base-builder-rust@sha256:503035e2840f0e084684762b6b1ba4e5bde4a9999f2246ce9d4772f670812ea2
 COPY . $SRC/rust-fetch
 COPY .clusterfuzzlite/build.sh $SRC/
 WORKDIR $SRC/rust-fetch
